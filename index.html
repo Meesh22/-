@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>نادي الطفل القارئ | رحلة قرائية على مدى ١١ يوماً</title>
+  <meta name="description" content="نادي الطفل القارئ: رحلة قرائية ممتعة على مدى ١١ يوماً، بألعاب ومجموعات تتنافس بالنقاط.">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="favicon.png">
+  <meta property="og:site_name" content="نادي الطفل القارئ">
+  <meta property="og:title" content="نادي الطفل القارئ">
+  <meta property="og:description" content="نقرأ معاً، ونلعب، وتنافس بالنقاط على مدى ١١ يوماً.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- الشريط العلوي -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top" aria-label="نادي الطفل القارئ">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 7.5C7.6 6.3 11.6 6.6 15 8.5V25.5C11.6 23.6 7.6 23.3 4 24.5V7.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+            <path d="M28 7.5C24.4 6.3 20.4 6.6 17 8.5V25.5C20.4 23.6 24.4 23.3 28 24.5V7.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+            <path d="M15 8.5V25.5M17 8.5V25.5" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M7 12.2H12.2M7 15.5H12.2M19.8 12.2H25M19.8 15.5H25" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-name">نادي الطفل القارئ</span>
+      </a>
+
+      <div class="topbar-actions">
+        <button type="button" class="btn-admin" id="openAdminBtn" aria-haspopup="dialog">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z" stroke="currentColor" stroke-width="1.8"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.88l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.88-.34 1.7 1.7 0 0 0-1 1.56V21a2 2 0 1 1-4 0v-.09a1.7 1.7 0 0 0-1-1.56 1.7 1.7 0 0 0-1.88.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.7 1.7 0 0 0 .34-1.88 1.7 1.7 0 0 0-1.56-1H3a2 2 0 1 1 0-4h.09a1.7 1.7 0 0 0 1.56-1 1.7 1.7 0 0 0-.34-1.88l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.7 1.7 0 0 0 1.88.34H9a1.7 1.7 0 0 0 1-1.56V3a2 2 0 1 1 4 0v.09a1.7 1.7 0 0 0 1 1.56 1.7 1.7 0 0 0 1.88-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.7 1.7 0 0 0-.34 1.88V9a1.7 1.7 0 0 0 1.56 1H21a2 2 0 1 1 0 4h-.09a1.7 1.7 0 0 0-1.51 1Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          لوحة التحكم
+        </button>
+        <span class="preview-badge"><i class="dot" aria-hidden="true"></i> نسخة تجريبية</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container page-main">
+
+    <!-- البانر الرئيسي -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-content">
+        <div class="hero-text">
+          <p class="hero-kicker"><span class="kicker-line" aria-hidden="true"></span> رحلة قرائية على مدى <span id="heroDaysCount">١١</span> يوماً</p>
+          <h1 id="heroTitle">نادي الطفل القارئ</h1>
+          <p class="hero-subtitle">نقرأ معاً، ونلعب، وتنافس بالنقاط.</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg class="book-svg" viewBox="0 0 420 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- القوس والنجوم -->
+            <path d="M74 176C74 106 130 52 210 52C290 52 346 106 346 176" stroke="#C9B482" stroke-opacity="0.55" stroke-width="1.4"/>
+            <path d="M90 176C90 116 142 68 210 68C278 68 330 116 330 176" stroke="#C9B482" stroke-opacity="0.3" stroke-width="1.2" stroke-dasharray="3 7"/>
+            <circle cx="118" cy="108" r="2.6" fill="#E4C77B"/>
+            <circle cx="302" cy="108" r="2.6" fill="#E4C77B"/>
+            <circle cx="210" cy="52" r="2.6" fill="#E4C77B"/>
+            <circle cx="160" cy="66" r="1.8" fill="#E4C77B" fill-opacity="0.7"/>
+            <circle cx="260" cy="66" r="1.8" fill="#E4C77B" fill-opacity="0.7"/>
+            <path d="M210 38V48M205 43H215" stroke="#C9B482" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M116 44L120 55L131 59L120 63L116 74L112 63L101 59L112 55L116 44Z" fill="#E4C77B"/>
+            <path d="M306 44L310 55L321 59L310 63L306 74L302 63L291 59L302 55L306 44Z" fill="#E4C77B"/>
+            <path d="M334 132L337 140L345 143L337 146L334 154L331 146L323 143L331 140L334 132Z" fill="#E4C77B" fill-opacity="0.9"/>
+            <path d="M210 88L213 96L221 99L213 102L210 110L207 102L199 99L207 96L210 88Z" stroke="#C9B482" stroke-width="1.3"/>
+            <path d="M177 96L179 101L184 103L179 105L177 110L175 105L170 103L175 101L177 96Z" fill="#E4C77B" fill-opacity="0.75"/>
+            <path d="M243 96L245 101L250 103L245 105L243 110L241 105L236 103L241 101L243 96Z" fill="#E4C77B" fill-opacity="0.75"/>
+
+            <!-- ظل الكتاب -->
+            <ellipse cx="210" cy="240" rx="138" ry="12" fill="#071F1B" fill-opacity="0.55"/>
+
+            <!-- غلاف الكتاب -->
+            <path d="M70 175C105 160 160 159 210 180C260 159 315 160 350 175L350 223C312 208 260 207 210 229C160 207 108 208 70 223V175Z" fill="#D8A85C"/>
+            <path d="M70 223C108 208 160 207 210 229C260 207 312 208 350 223L346 230C308 216 260 215 210 236C160 215 112 216 74 230L70 223Z" fill="#B98842"/>
+
+            <!-- الصفحات -->
+            <path d="M76 166C112 148 164 149 210 174V223C164 198 112 197 76 214V166Z" fill="#FDF6E3"/>
+            <path d="M344 166C308 148 256 149 210 174V223C256 198 308 197 344 214V166Z" fill="#F9F0D9"/>
+            <path d="M210 174V223" stroke="#E5D5B4" stroke-width="1.5"/>
+
+            <!-- سطور الكتاب -->
+            <g stroke="#D9C8A4" stroke-width="2.2" stroke-linecap="round">
+              <path d="M100 179C124 171 152 172 178 182"/>
+              <path d="M100 190C124 182 152 183 178 193"/>
+              <path d="M100 201C124 193 152 194 178 204"/>
+              <path d="M242 182C268 172 296 171 320 179"/>
+              <path d="M242 193C268 183 296 182 320 190"/>
+              <path d="M242 204C268 194 296 193 320 201"/>
+            </g>
+
+            <!-- الشريط المرجاني -->
+            <path d="M262 160V216L272 207L282 216V162L262 160Z" fill="#1E645C"/>
+            <path d="M262 160L272 166L282 162" stroke="#164A44" stroke-width="1"/>
+
+            <!-- أقواس زخرفية جانبية -->
+            <path d="M56 203H70M350 203H364" stroke="#C9B482" stroke-opacity="0.6" stroke-width="1.2"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- شريط أيام الرحلة -->
+    <section class="journey-card" aria-labelledby="journeyTitle">
+      <div class="journey-head">
+        <div>
+          <h2 id="journeyTitle">أيام الرحلة</h2>
+          <p id="journeySubtitle" class="muted">اليوم الثالث · مثال للعرض</p>
+        </div>
+        <div class="day-progress-pill" id="dayProgressPill">اليوم ٣ من ١١</div>
+      </div>
+      <div class="days-track" id="daysTrack" role="tablist" aria-label="اختر يومًا من أيام الرحلة"></div>
+    </section>
+
+    <!-- المحتوى الرئيسي: الترتيب + الألعاب -->
+    <div class="main-grid">
+
+      <!-- ترتيب المجموعات -->
+      <section class="panel ranking-panel" aria-labelledby="rankingTitle">
+        <div class="panel-head">
+          <h2 id="rankingTitle">ترتيب المجموعات</h2>
+          <span class="soft-pill" id="rankingBadge">ترتيب تجريبي</span>
+        </div>
+        <div class="ranking-list" id="rankingList"></div>
+        <p class="panel-footnote">تظهر أسماء المجموعات ونقاطها فقط · أسماء الطلاب في لوحة التحكم</p>
+      </section>
+
+      <!-- الألعاب -->
+      <section class="panel games-panel" aria-labelledby="gamesTitle">
+        <div class="panel-head">
+          <h2 id="gamesTitle">الألعاب</h2>
+          <span class="soft-pill" id="gamesDayBadge">اليوم ٣</span>
+        </div>
+        <div id="gamesBody" class="games-body"></div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>نادي الطفل القارئ · نسخة مستقلة بهوية جليس</span>
+      <span>أسماء المجموعات والنقاط بيانات قابلة للتعديل من لوحة التحكم</span>
+    </div>
+  </footer>
+
+  <!-- لوحة التحكم -->
+  <div class="admin-overlay" id="adminOverlay" hidden>
+    <div class="admin-panel" role="dialog" aria-modal="true" aria-labelledby="adminTitle">
+      <div class="admin-header">
+        <div>
+          <h2 id="adminTitle">لوحة تحكم النادي</h2>
+          <p>تحكّم بالمجموعات، الطلاب، النقاط، الأيام والألعاب</p>
+        </div>
+        <button type="button" class="icon-btn" id="closeAdminBtn" aria-label="إغلاق لوحة التحكم">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+
+      <div class="admin-tabs" role="tablist" aria-label="أقسام لوحة التحكم">
+        <button type="button" class="admin-tab is-active" data-tab="groups" role="tab" aria-selected="true">المجموعات والطلاب</button>
+        <button type="button" class="admin-tab" data-tab="points" role="tab" aria-selected="false">النقاط</button>
+        <button type="button" class="admin-tab" data-tab="days" role="tab" aria-selected="false">الأيام والألعاب</button>
+        <button type="button" class="admin-tab" data-tab="data" role="tab" aria-selected="false">الحفظ الدائم</button>
+      </div>
+
+      <div class="admin-content" id="adminContent"></div>
+    </div>
+  </div>
+
+  <!-- مسرح اللعبة التفاعلي بملء الشاشة -->
+  <div class="game-stage" id="gameStage" hidden role="dialog" aria-modal="true" aria-labelledby="stageTitle">
+    <div class="stage-ambient" id="stageAmbient" aria-hidden="true"></div>
+    <div class="stage-shell">
+      <header class="stage-topbar">
+        <div class="stage-brand">
+          <span class="stage-emblem" id="stageEmblem" aria-hidden="true"></span>
+          <div>
+            <span class="stage-kicker" id="stageKicker"></span>
+            <h2 id="stageTitle"></h2>
+          </div>
+        </div>
+        <div class="stage-tools">
+          <span class="stage-group-chip" id="stageGroupChip"></span>
+          <button type="button" class="stage-icon-btn" id="stageSoundBtn" aria-label="كتم الصوت" title="الصوت"></button>
+          <button type="button" class="stage-exit-btn" id="exitStageBtn">خروج من اللعبة</button>
+        </div>
+      </header>
+      <div class="stage-body" id="stageBody"></div>
+    </div>
+    <div class="celebration-layer" id="celebrationLayer" aria-hidden="true"></div>
+  </div>
+
+  <!-- نافذة منح النقاط السريعة من بطاقة اللعبة -->
+  <div class="mini-overlay" id="awardOverlay" hidden>
+    <div class="mini-modal" role="dialog" aria-modal="true" aria-labelledby="awardTitle">
+      <div class="mini-head">
+        <h3 id="awardTitle">تسجيل نقاط اللعبة</h3>
+        <button type="button" class="icon-btn" id="closeAwardBtn" aria-label="إغلاق">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <p id="awardDesc" class="muted"></p>
+      <div id="awardGroups"></div>
+    </div>
+  </div>
+
+  <div class="toast-wrap" id="toastWrap" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
