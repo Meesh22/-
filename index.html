@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>نادي الطفل القارئ | رحلة قرائية على مدى ١١ يوماً</title>
+  <title>نادي الطفل القارئ | رحلة قرائية على مدى ١١ يومًا</title>
   <meta name="description" content="نادي الطفل القارئ: رحلة قرائية ممتعة على مدى ١١ يوماً، بألعاب ومجموعات تتنافس بالنقاط.">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="apple-touch-icon" href="favicon.png">
   <meta property="og:site_name" content="نادي الطفل القارئ">
   <meta property="og:title" content="نادي الطفل القارئ">
-  <meta property="og:description" content="نقرأ معاً، ونلعب، وتنافس بالنقاط على مدى ١١ يوماً.">
+  <meta property="og:description" content="نقرأ معًا، ونلعب، ونتنافس بالنقاط على مدى ١١ يومًا.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -20,7 +20,7 @@
   <!-- الشريط العلوي -->
   <header class="topbar">
     <div class="container topbar-inner">
-      <a class="brand" href="#top" aria-label="نادي الطفل القارئ">
+      <a class="brand" href="#home" aria-label="نادي الطفل القارئ">
         <span class="brand-icon" aria-hidden="true">
           <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M4 7.5C7.6 6.3 11.6 6.6 15 8.5V25.5C11.6 23.6 7.6 23.3 4 24.5V7.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
@@ -32,26 +32,23 @@
         <span class="brand-name">نادي الطفل القارئ</span>
       </a>
 
-      <div class="topbar-actions">
-        <button type="button" class="btn-admin" id="openAdminBtn" aria-haspopup="dialog">
-          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z" stroke="currentColor" stroke-width="1.8"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.88l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.88-.34 1.7 1.7 0 0 0-1 1.56V21a2 2 0 1 1-4 0v-.09a1.7 1.7 0 0 0-1-1.56 1.7 1.7 0 0 0-1.88.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.7 1.7 0 0 0 .34-1.88 1.7 1.7 0 0 0-1.56-1H3a2 2 0 1 1 0-4h.09a1.7 1.7 0 0 0 1.56-1 1.7 1.7 0 0 0-.34-1.88l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.7 1.7 0 0 0 1.88.34H9a1.7 1.7 0 0 0 1-1.56V3a2 2 0 1 1 4 0v.09a1.7 1.7 0 0 0 1 1.56 1.7 1.7 0 0 0 1.88-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.7 1.7 0 0 0-.34 1.88V9a1.7 1.7 0 0 0 1.56 1H21a2 2 0 1 1 0 4h-.09a1.7 1.7 0 0 0-1.51 1Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          لوحة التحكم
-        </button>
-        <span class="preview-badge"><i class="dot" aria-hidden="true"></i> نسخة تجريبية</span>
-      </div>
+      <nav class="topbar-actions" aria-label="روابط إضافية">
+        <a href="#achievement">ملف الإنجاز</a>
+        <button type="button" id="openAdminBtn">لوحة التحكم</button>
+      </nav>
     </div>
   </header>
 
-  <main id="top" class="container page-main">
+  <main id="main-content" class="container page-main">
 
     <!-- البانر الرئيسي -->
-    <section class="hero" aria-labelledby="heroTitle">
+    <section id="welcome" class="hero" aria-labelledby="heroTitle">
       <div class="hero-glow" aria-hidden="true"></div>
       <div class="hero-content">
         <div class="hero-text">
-          <p class="hero-kicker"><span class="kicker-line" aria-hidden="true"></span> رحلة قرائية على مدى <span id="heroDaysCount">١١</span> يوماً</p>
-          <h1 id="heroTitle">نادي الطفل القارئ</h1>
-          <p class="hero-subtitle">نقرأ معاً، ونلعب، وتنافس بالنقاط.</p>
+          <p class="hero-kicker"><span class="kicker-line" aria-hidden="true"></span> رحلة قرائية على مدى <span>١١</span> يومًا</p>
+          <h1 id="heroTitle" tabindex="-1">نادي الطفل القارئ</h1>
+          <p class="hero-subtitle">نقرأ معًا، ونلعب، ونتنافس بالنقاط.</p>
         </div>
         <div class="hero-art" aria-hidden="true">
           <svg class="book-svg" viewBox="0 0 420 280" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -104,113 +101,29 @@
       </div>
     </section>
 
-    <!-- شريط أيام الرحلة -->
-    <section class="journey-card" aria-labelledby="journeyTitle">
-      <div class="journey-head">
-        <div>
-          <h2 id="journeyTitle">أيام الرحلة</h2>
-          <p id="journeySubtitle" class="muted">اليوم الثالث · مثال للعرض</p>
-        </div>
-        <div class="day-progress-pill" id="dayProgressPill">اليوم ٣ من ١١</div>
-      </div>
-      <div class="days-track" id="daysTrack" role="tablist" aria-label="اختر يومًا من أيام الرحلة"></div>
-    </section>
-
-    <!-- المحتوى الرئيسي: الترتيب + الألعاب -->
-    <div class="main-grid">
-
-      <!-- ترتيب المجموعات -->
-      <section class="panel ranking-panel" aria-labelledby="rankingTitle">
-        <div class="panel-head">
-          <h2 id="rankingTitle">ترتيب المجموعات</h2>
-          <span class="soft-pill" id="rankingBadge">ترتيب تجريبي</span>
-        </div>
-        <div class="ranking-list" id="rankingList"></div>
-        <p class="panel-footnote">تظهر أسماء المجموعات ونقاطها فقط · أسماء الطلاب في لوحة التحكم</p>
-      </section>
-
-      <!-- الألعاب -->
-      <section class="panel games-panel" aria-labelledby="gamesTitle">
-        <div class="panel-head">
-          <h2 id="gamesTitle">الألعاب</h2>
-          <span class="soft-pill" id="gamesDayBadge">اليوم ٣</span>
-        </div>
-        <div id="gamesBody" class="games-body"></div>
-      </section>
-
-    </div>
+    <div id="screen" class="club-screen"></div>
+    <noscript>يحتاج الموقع إلى JavaScript لعرض المسابقات والنتائج.</noscript>
   </main>
+  <footer class="footer"><div class="container footer-inner">
+    <span>نادي الطفل القارئ <span aria-hidden="true">·</span> بهوية نادي جليس</span>
+    <span>١١ يومًا مع الكتاب</span>
+  </div></footer>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <span>نادي الطفل القارئ · نسخة مستقلة بهوية جليس</span>
-      <span>أسماء المجموعات والنقاط بيانات قابلة للتعديل من لوحة التحكم</span>
-    </div>
-  </footer>
-
-  <!-- لوحة التحكم -->
-  <div class="admin-overlay" id="adminOverlay" hidden>
-    <div class="admin-panel" role="dialog" aria-modal="true" aria-labelledby="adminTitle">
-      <div class="admin-header">
-        <div>
-          <h2 id="adminTitle">لوحة تحكم النادي</h2>
-          <p>تحكّم بالمجموعات، الطلاب، النقاط، الأيام والألعاب</p>
-        </div>
-        <button type="button" class="icon-btn" id="closeAdminBtn" aria-label="إغلاق لوحة التحكم">
-          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-        </button>
-      </div>
-
-      <div class="admin-tabs" role="tablist" aria-label="أقسام لوحة التحكم">
-        <button type="button" class="admin-tab is-active" data-tab="groups" role="tab" aria-selected="true">المجموعات والطلاب</button>
-        <button type="button" class="admin-tab" data-tab="points" role="tab" aria-selected="false">النقاط</button>
-        <button type="button" class="admin-tab" data-tab="days" role="tab" aria-selected="false">الأيام والألعاب</button>
-        <button type="button" class="admin-tab" data-tab="data" role="tab" aria-selected="false">الحفظ الدائم</button>
-      </div>
-
-      <div class="admin-content" id="adminContent"></div>
-    </div>
-  </div>
-
-  <!-- مسرح اللعبة التفاعلي بملء الشاشة -->
-  <div class="game-stage" id="gameStage" hidden role="dialog" aria-modal="true" aria-labelledby="stageTitle">
-    <div class="stage-ambient" id="stageAmbient" aria-hidden="true"></div>
-    <div class="stage-shell">
-      <header class="stage-topbar">
-        <div class="stage-brand">
-          <span class="stage-emblem" id="stageEmblem" aria-hidden="true"></span>
-          <div>
-            <span class="stage-kicker" id="stageKicker"></span>
-            <h2 id="stageTitle"></h2>
-          </div>
-        </div>
-        <div class="stage-tools">
-          <span class="stage-group-chip" id="stageGroupChip"></span>
-          <button type="button" class="stage-icon-btn" id="stageSoundBtn" aria-label="كتم الصوت" title="الصوت"></button>
-          <button type="button" class="stage-exit-btn" id="exitStageBtn">خروج من اللعبة</button>
-        </div>
-      </header>
-      <div class="stage-body" id="stageBody"></div>
-    </div>
-    <div class="celebration-layer" id="celebrationLayer" aria-hidden="true"></div>
-  </div>
-
-  <!-- نافذة منح النقاط السريعة من بطاقة اللعبة -->
-  <div class="mini-overlay" id="awardOverlay" hidden>
-    <div class="mini-modal" role="dialog" aria-modal="true" aria-labelledby="awardTitle">
-      <div class="mini-head">
-        <h3 id="awardTitle">تسجيل نقاط اللعبة</h3>
-        <button type="button" class="icon-btn" id="closeAwardBtn" aria-label="إغلاق">
-          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-        </button>
-      </div>
-      <p id="awardDesc" class="muted"></p>
-      <div id="awardGroups"></div>
-    </div>
-  </div>
-
-  <div class="toast-wrap" id="toastWrap" aria-live="polite"></div>
-
-  <script src="app.js"></script>
+  <dialog id="admin" class="club-dialog" aria-labelledby="adminTitle">
+    <header class="dialog-head">
+      <h2 id="adminTitle">لوحة التحكم</h2>
+      <form method="dialog"><button class="icon-btn" aria-label="إغلاق لوحة التحكم" title="إغلاق">×</button></form>
+    </header>
+    <div id="adminContent" class="dialog-content"></div>
+  </dialog>
+  <dialog id="stage" class="club-dialog stage" aria-labelledby="stageTitle">
+    <header class="dialog-head">
+      <div><p class="eyebrow" id="stageTheme"></p><h2 id="stageTitle">المسابقة</h2></div>
+      <button type="button" class="icon-btn" data-do="exit-game" aria-label="الخروج من المسابقة" title="خروج">×</button>
+    </header>
+    <div id="stageContent" class="dialog-content"></div>
+  </dialog>
+  <div id="notice" class="notice" aria-live="polite" role="status"></div>
+  <script src="app.js" defer></script>
 </body>
 </html>
